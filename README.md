@@ -1,3 +1,28 @@
+# Closet-Queen
+
+[Browser demo](https://riaayadav.github.io/Closet-Queen/) · [Source](https://github.com/riaayadav/Closet-Queen)
+
+The Pages edition uses the same interface as the Java application. Explore both roles using the demo buttons. Data stays in IndexedDB on this browser. All local profiles share one sandbox. Use sample details only. Sign out and select Reset demo to restore the examples. The Java version below provides server sessions and a shared SQL database.
+
+## Build and test the Pages edition
+
+Run these commands from the repository root with Python 3 and Node.js installed.
+
+~~~sh
+python pages/build.py dist/Closet-Queen
+python -m http.server 8193 --bind 127.0.0.1 --directory dist
+~~~
+
+Visit http://127.0.0.1:8193/Closet-Queen/ in a modern browser. In another terminal run the mobile smoke tests with Playwright and Chromium.
+
+~~~sh
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node pages/smoke.cjs
+~~~
+
+The gh-pages branch contains only the built static files. Select that branch and the root folder in Settings → Pages. Rebuild and republish the branch after changing the application.
+
 # Closet Muse — Personal Style Studio
 
 A complete college project based on the Closet Queen smart wardrobe concept. Built with **Java 17+, HTML, CSS, JavaScript, JDBC, Jakarta Servlets and MVC**. Includes client and administrator interfaces, real SQL persistence, image uploads and original offline clothing illustrations.

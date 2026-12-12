@@ -1,0 +1,370 @@
+{
+  "labels": [
+    {
+      "id": 1,
+      "kind": "category",
+      "name": "Tops"
+    },
+    {
+      "id": 2,
+      "kind": "category",
+      "name": "Bottoms"
+    },
+    {
+      "id": 3,
+      "kind": "category",
+      "name": "Dresses"
+    },
+    {
+      "id": 4,
+      "kind": "category",
+      "name": "Shoes"
+    },
+    {
+      "id": 5,
+      "kind": "category",
+      "name": "Bags"
+    },
+    {
+      "id": 6,
+      "kind": "category",
+      "name": "Accessories"
+    },
+    {
+      "id": 7,
+      "kind": "season",
+      "name": "Summer"
+    },
+    {
+      "id": 8,
+      "kind": "season",
+      "name": "Rainy"
+    },
+    {
+      "id": 9,
+      "kind": "season",
+      "name": "Winter"
+    },
+    {
+      "id": 10,
+      "kind": "season",
+      "name": "All season"
+    },
+    {
+      "id": 11,
+      "kind": "occasion",
+      "name": "College"
+    },
+    {
+      "id": 12,
+      "kind": "occasion",
+      "name": "Casual"
+    },
+    {
+      "id": 13,
+      "kind": "occasion",
+      "name": "Party"
+    },
+    {
+      "id": 14,
+      "kind": "occasion",
+      "name": "Formal"
+    },
+    {
+      "id": 15,
+      "kind": "occasion",
+      "name": "Wedding"
+    },
+    {
+      "id": 16,
+      "kind": "occasion",
+      "name": "Travel"
+    },
+    {
+      "id": 17,
+      "kind": "occasion",
+      "name": "Date"
+    }
+  ],
+  "catalog": [
+    {
+      "id": 3,
+      "name": "Sunday in bloom",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Ivory floral",
+      "image": "assets/photos/floral-dress.png",
+      "caption": "Wear a little sunshine, wherever the day goes.",
+      "sticker": "bloom",
+      "created_at": "2026-12-12 17:05:37.092528",
+      "category": "Dresses",
+      "season": "Summer"
+    },
+    {
+      "id": 2,
+      "name": "Rose-hour satin dress",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Rose",
+      "image": "assets/photos/rose-dress.png",
+      "caption": "A little satin. A lot of confidence.",
+      "sticker": "party",
+      "created_at": "2026-12-12 17:05:37.092252",
+      "category": "Dresses",
+      "season": "Summer"
+    },
+    {
+      "id": 1,
+      "name": "Little lilac dress",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Lilac",
+      "image": "assets/photos/lilac-dress.png",
+      "caption": "For slow afternoons and main-character moments.",
+      "sticker": "dreamy",
+      "created_at": "2026-12-12 17:05:37.091052",
+      "category": "Dresses",
+      "season": "Summer"
+    }
+  ],
+  "clothing": [
+    {
+      "id": 12,
+      "user_id": 2,
+      "name": "Sunday in bloom",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Ivory floral",
+      "notes": "Included sample photo. Add your own picture or personalize this piece.",
+      "image": "assets/photos/floral-dress.png",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:37.08646",
+      "caption": "Wear a little sunshine, wherever the day goes.",
+      "sticker": "bloom",
+      "category": "Dresses",
+      "season": "Summer"
+    },
+    {
+      "id": 11,
+      "user_id": 2,
+      "name": "Rose-hour satin dress",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Rose",
+      "notes": "Included sample photo. Add your own picture or personalize this piece.",
+      "image": "assets/photos/rose-dress.png",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:37.079292",
+      "caption": "A little satin. A lot of confidence.",
+      "sticker": "party",
+      "category": "Dresses",
+      "season": "Summer"
+    },
+    {
+      "id": 8,
+      "user_id": 2,
+      "name": "After-hours heels",
+      "category_id": 4,
+      "season_id": 10,
+      "color": "Pink",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/heels.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.609365",
+      "caption": "",
+      "sticker": "",
+      "category": "Shoes",
+      "season": "All season"
+    },
+    {
+      "id": 7,
+      "user_id": 2,
+      "name": "Cloud-soft cardigan",
+      "category_id": 1,
+      "season_id": 9,
+      "color": "Lilac",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/cardigan.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.608718",
+      "caption": "",
+      "sticker": "",
+      "category": "Tops",
+      "season": "Winter"
+    },
+    {
+      "id": 6,
+      "user_id": 2,
+      "name": "Golden hour necklace",
+      "category_id": 6,
+      "season_id": 10,
+      "color": "Gold",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/necklace.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.608101",
+      "caption": "",
+      "sticker": "",
+      "category": "Accessories",
+      "season": "All season"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "name": "The coffee-run tote",
+      "category_id": 5,
+      "season_id": 10,
+      "color": "Tan",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/bag.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.604568",
+      "caption": "",
+      "sticker": "",
+      "category": "Bags",
+      "season": "All season"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "name": "City-day sneakers",
+      "category_id": 4,
+      "season_id": 10,
+      "color": "Cream",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/shoes.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.603611",
+      "caption": "",
+      "sticker": "",
+      "category": "Shoes",
+      "season": "All season"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "name": "Little lilac dress",
+      "category_id": 3,
+      "season_id": 7,
+      "color": "Lilac",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/photos/lilac-dress.png",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.602906",
+      "caption": "For slow afternoons and main-character moments.",
+      "sticker": "dreamy",
+      "category": "Dresses",
+      "season": "Summer"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "name": "Sunday wide-leg jeans",
+      "category_id": 2,
+      "season_id": 10,
+      "color": "Blue",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/jeans.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.602194",
+      "caption": "",
+      "sticker": "",
+      "category": "Bottoms",
+      "season": "All season"
+    },
+    {
+      "id": 1,
+      "user_id": 2,
+      "name": "The everyday blouse",
+      "category_id": 1,
+      "season_id": 7,
+      "color": "Blush",
+      "notes": "A little favorite from my wardrobe.",
+      "image": "assets/blouse.svg",
+      "laundry": false,
+      "created_at": "2026-12-12 17:05:16.597859",
+      "caption": "",
+      "sticker": "",
+      "category": "Tops",
+      "season": "Summer"
+    }
+  ],
+  "outfits": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "name": "Coffee & campus",
+      "occasion_id": 11,
+      "season_id": 7,
+      "favorite": true,
+      "created_at": "2026-12-12 17:05:16.611406",
+      "occasion": "College",
+      "season": "Summer",
+      "items": [
+        1,
+        2,
+        4,
+        5
+      ]
+    }
+  ],
+  "plans": [],
+  "feedback": [],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "A little closet reset",
+      "body": "Make room for your favorites. Build a look you love, then give it a day on your calendar.",
+      "created_at": "2026-12-12 17:05:16.654466"
+    }
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "season_id": 7,
+      "occasion_id": 12,
+      "category_id": 1,
+      "tip": "Start with a light top and build a breathable, easygoing look.",
+      "season": "Summer",
+      "occasion": "Casual",
+      "category": "Tops"
+    }
+  ],
+  "settings": [
+    {
+      "setting_key": "banner",
+      "setting_value": "A little more you. A little less what to wear."
+    },
+    {
+      "setting_key": "dress_collection_v1",
+      "setting_value": "installed"
+    },
+    {
+      "setting_key": "catalog_v1",
+      "setting_value": "installed"
+    }
+  ],
+  "users": [
+    {
+      "id": 2,
+      "name": "Riya",
+      "email": "riya@closetmuse.local",
+      "role": "CLIENT",
+      "active": true,
+      "created_at": "2026-12-12 17:05:16.579404",
+      "demo": "Muse@12345"
+    },
+    {
+      "id": 1,
+      "name": "Studio Admin",
+      "email": "admin@closetmuse.local",
+      "role": "ADMIN",
+      "active": true,
+      "created_at": "2026-12-12 17:05:15.870406",
+      "demo": "Admin@12345"
+    }
+  ],
+  "next": 100,
+  "activity": [],
+  "reports": []
+}

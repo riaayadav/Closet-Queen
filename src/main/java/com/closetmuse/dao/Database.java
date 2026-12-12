@@ -53,7 +53,7 @@ public final class Database {
         try{
             String[][] items={{"Little lilac dress","Lilac","lilac-dress","For slow afternoons and main-character moments.","dreamy"},{"Rose-hour satin dress","Rose","rose-dress","A little satin. A lot of confidence.","party"},{"Sunday in bloom","Ivory floral","floral-dress","Wear a little sunshine, wherever the day goes.","bloom"}};
             for(var d:items)Dao.insert(c,"INSERT INTO catalog(name,category_id,season_id,color,image,caption,sticker) VALUES(?,?,?,?,?,?,?)",d[0],category.get("id"),season.get("id"),d[1],"/assets/photos/"+d[2]+".png",d[3],d[4]);
-            Dao.insert(c,"INSERT INTO settings VALUES('catalog_v1','installed')");c.commit();
+            Dao.update(c,"INSERT INTO settings VALUES('catalog_v1','installed')");c.commit();
         }catch(SQLException e){c.rollback();throw e;}finally{c.setAutoCommit(auto);}
     }
     private static void dressCollection(Connection c)throws SQLException{
@@ -70,7 +70,7 @@ public final class Database {
                 for(var dress:additions)if(Dao.one(c,"SELECT id FROM clothing WHERE user_id=? AND name=?",uid,dress[0])==null)
                     Dao.insert(c,"INSERT INTO clothing(user_id,name,category_id,season_id,color,notes,image,caption,sticker) VALUES(?,?,?,?,?,?,?,?,?)",uid,dress[0],category.get("id"),summer.get("id"),dress[1],"Included sample photo. Add your own picture or personalize this piece.","/assets/photos/"+dress[2]+".png",dress[3],dress[4]);
             }
-            Dao.insert(c,"INSERT INTO settings(setting_key,setting_value) VALUES('dress_collection_v1','installed')");c.commit();
+            Dao.update(c,"INSERT INTO settings(setting_key,setting_value) VALUES('dress_collection_v1','installed')");c.commit();
         }catch(SQLException e){c.rollback();throw e;}finally{c.setAutoCommit(auto);}
     }
     private static Object label(Connection c,String kind,String name)throws SQLException{return Dao.one(c,"SELECT id FROM labels WHERE kind=? AND name=?",kind,name).get("id");}
