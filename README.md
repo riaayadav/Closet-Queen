@@ -1,6 +1,6 @@
 # Closet-Queen
 
-[Browser demo](https://riaayadav.github.io/Closet-Queen/) · [Source](https://github.com/riaayadav/Closet-Queen)
+[Browser demo](https://riaayadav.github.io/TRIP-PLANNER/Closet-Queen/) · [Source](https://github.com/riaayadav/Closet-Queen)
 
 The Pages edition uses the same interface as the Java application. Explore both roles using the demo buttons. Data stays in IndexedDB on this browser. All local profiles share one sandbox. Use sample details only. Sign out and select Reset demo to restore the examples. The Java version below provides server sessions and a shared SQL database.
 
@@ -21,7 +21,7 @@ npx playwright install chromium
 node pages/smoke.cjs
 ~~~
 
-The gh-pages branch contains only the built static files. Select that branch and the root folder in Settings → Pages. Rebuild and republish the branch after changing the application.
+The gh-pages branch contains the browser build. The public demo is deployed as the Closet-Queen directory on the TRIP-PLANNER gh-pages branch. Update both copies when publishing a new build.
 
 # Closet Muse — Personal Style Studio
 
